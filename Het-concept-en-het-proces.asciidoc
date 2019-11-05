@@ -1,1 +1,41 @@
-,
+Tijdens het project bij functional programming ben ik bezig geweest met maken van een datavisualisatie voor het nationaal museum van wereldculturen [NMWC](https://www.afrikamuseum.nl/nl/themas/onze-collectie-1?gclid=Cj0KCQjw6eTtBRDdARIsANZWjYaDdzuJw6gfUXT65gssgV_yT2V9FASpszgdB04drYlTOWh2ZV4CmXQaAhKsEALw_wcB). 
+
+Eerst begon ik om te gaan kijken wat een interessant onderwerp was om een datavisualisatie over te gaan maken. 
+verschillende ideeen die in me op kwamen:
+*
+*
+*
+
+Vervolgens heb ik een onderwerp gekozen welke mij het meest interessants lijkt om uit te werken. Hiervan ben ik verschillende versies van gaan schetsen. 
+![schets concept](images/schetsen.png)
+
+### Het concept:
+
+### Features
+
+
+### Welke data heb ik daar voor nodig om mijn idee uit te gaan werken?
+
+Nadat ik mijn concept voor de datavisualisatie had bepaald, begon ik met nadenken over welke data ik nodig heb voor het concept en hoe ik dit kon gaan ophalen uit sparql. Ik had in ieder geval nodig:
+* 
+* 
+* 
+* 
+* 
+Vervolgens moest ik gaan kijken hoe ik de data kon gaan ophalen.
+
+#### Hoe ga ik deze data ophalen?
+![data uit sparql](images/sparql.png)
+Door middel van deze query heb ik data opgehaald uit SPARQL. 
+```
+```
+### Uitwerking
+
+ ![](images/collectiehomepage.png)
+De datavisualisatie
+
+ ![](images/collectiehome.png)
+
+ Om meer te weten over wat ik per dag heb gedaan zie: 
+ * [Week 1](https://github.com/emmaoudmaijer/functional-programming/wiki/Week1-Functional-programming)
+ * [Week 2](https://github.com/emmaoudmaijer/functional-programming/wiki/Week2-Functional-programming)
