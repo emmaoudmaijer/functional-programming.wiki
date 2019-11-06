@@ -20,7 +20,34 @@ Op de tweede dag van het project begon ik met het maken van schetsen voor mijn c
  Dat laatste kan ook nog zonder jaartallen, met herkomst. Dan wordt het gewoon een bar chart in plaats van de bolletjes en kun je zien in welk land de meeste ruilmiddelen voorkwamen.
 
 ## Dag 3 - Woensdag - Beginnen aan het maken van de datavisualisatie
-Op de derde dag ben ik weer naar school gegaan omdat ik niet te veel wilde missen. Ik heb mijn concept voorgelegd bij Ivo en gekeken met hem naar de beste manier om de data op te halen uit sparql. 
+Op de derde dag ben ik weer naar school gegaan omdat ik niet te veel wilde missen. Ik heb mijn concept voorgelegd bij Ivo en gekeken met hem naar de beste manier om de data op te halen uit sparql. We hebben de naar de sparql query gekeken en deze afgekregen. Deze query haalt de volgende onderliggende herkomst-dingen op onder term "geografische herkomst" en telt hoeveel objecten daaraan gekoppeld zijn. Hiermee heb je dus heet aantal objecten per continent opgehaald. Alles met behulp van deze query:
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?herkomstSuper ?herkomstSuperLabel (COUNT(?cho) AS ?choCount) 
+WHERE {
+  <https://hdl.handle.net/20.500.11840/termmaster12591> skos:narrower* ?type .
+  ?type skos:prefLabel ?typeLabel .
+
+  <https://hdl.handle.net/20.500.11840/termmaster2> skos:narrower ?herkomstSuper .
+  ?herkomstSuper skos:prefLabel ?herkomstSuperLabel .
+
+  ?herkomstSuper skos:narrower* ?herkomstSub .
+  ?herkomstSub skos:prefLabel ?herkomstSubLabel .
+
+  ?cho dct:spatial ?herkomstSub .
+  ?cho edm:object ?type . 
+  
+} GROUP BY ?herkomstSuper ?herkomstSuperLabel
+```
+ Je kunt met deze query een interface bouwen, die "termmaster2" steeds vervangt door de herkomstSuper van je vorige query en daardoor inzoomt. Deze query filtert op object soort "ruilmiddelen"
+
+Ik was voor vandaag bang dat ik achter zou lopen door mijn afwezigheid, maar gelukkig heb ik mijn concept nu helemaal op orde en heb ik de juiste query. Aan het eind van de dag ben ik nog begonnen met het opschonen van de data van de enquete. Ik besloot de kolom: wat wil je worden? op te schonen aangezien iedereen daar net wat anders invult terwijl veel hetzelfde betekent.
 
 ## Dag 4 - Donderdag - Werken aan het maken van de datavisualisatie
 ## Dag 5 - Vrijdag - Werken aan het maken van de datavisualisatie
