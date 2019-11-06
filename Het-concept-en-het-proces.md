@@ -2,12 +2,15 @@ Tijdens het project bij functional programming ben ik bezig geweest met maken va
 
 Eerst begon ik om te gaan kijken wat een interessant onderwerp was om een datavisualisatie over te gaan maken. 
 verschillende ideeen die in me op kwamen:
-*
-*
-*
+* Vervoersmiddelen uit de collectie
+* Genezingstradities wereldwijd
+* Ruilmiddelen
+
+Eigenlijk leek mij de ruilmiddelen het meest interessantst om iets mee te gaan doen. De collectie van de ruilmiddelen bevat bijna 7000 objecten en is best wel belangrijk in de geschiedenis van handel. In traditionele samenlevingen was 'geld' niet het algemeen geldige waardemiddel, dat het in de moderne economie is. Men gebruikte voor verschillende doeleinden verschillende ruilmiddelen. Het lijkt me interessant om door middel van een datavisualisatie te laten zien waar de ruilmiddelen het meest voor kwamen.
 
 Vervolgens heb ik een onderwerp gekozen welke mij het meest interessants lijkt om uit te werken. Hiervan ben ik verschillende versies van gaan schetsen. 
 ![schets concept](images/schetsen.png)
+![schets concept](images/schets.png)
 
 ### Het concept:
 

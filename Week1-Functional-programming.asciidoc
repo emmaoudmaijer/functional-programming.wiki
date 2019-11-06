@@ -1,5 +1,0 @@
-## Dag 1 - Maandag - Repo opzetten en concept bedenken
-## Dag 2 - Dinsdag - Wiki opstarten, schetsen en nadenken over SPARQL
-## Dag 3 - Woensdag - Beginnen aan het maken van de datavisualisatie
-## Dag 4 - Donderdag - Werken aan het maken van de datavisualisatie
-## Dag 5 - Vrijdag - Werken aan het maken van de datavisualisatie
