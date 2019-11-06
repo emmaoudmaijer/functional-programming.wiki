@@ -20,7 +20,7 @@ Op de tweede dag van het project begon ik met het maken van schetsen voor mijn c
  Dat laatste kan ook nog zonder jaartallen, met herkomst. Dan wordt het gewoon een bar chart in plaats van de bolletjes en kun je zien in welk land de meeste ruilmiddelen voorkwamen.
 
 ## Dag 3 - Woensdag - Beginnen aan het maken van de datavisualisatie
-Op de derde dag ben ik weer naar school gegaan omdat ik niet te veel wilde missen. 
+Op de derde dag ben ik weer naar school gegaan omdat ik niet te veel wilde missen. Ik heb mijn concept voorgelegd bij Ivo en gekeken met hem naar de beste manier om de data op te halen uit sparql. 
 
 ## Dag 4 - Donderdag - Werken aan het maken van de datavisualisatie
 ## Dag 5 - Vrijdag - Werken aan het maken van de datavisualisatie
