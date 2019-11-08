@@ -1,0 +1,28 @@
+Op deze pagina vind je onderzoek en uitleg over:
+
+* Data inladen
+* Promise
+* Async/await
+* Data manipuleren
+
+Voordat je de data kan manipuleren moet je deze inladen in javacsript. Dit kan je handmatig doen, maar ook met een functie. 
+
+## Data handmatig inladen
+
+Dit is de makkelijkste manier om snel data in te laden en om te zetten naar een array. Als je zoals in mijn geval maar van 1 kolom de waardes wilt omzetten naar een array, kun je deze manier gebruiken. Het is misschien niet de mooiste manier, maar het werkt wel. 
+
+Eerst heb ik in de console alle waardes uit de kolom van de dataset van de enquete in een string gezet en deze in een variabelen gezet:
+```
+var kolomString = `//Hiertussen plak je alle waardes van een dataset die je wilt gebruiken.
+`
+```
+
+
+## Data inladen vanuit csv
+
+## Promise
+
+## async/await
+
+
+## data manipuleren

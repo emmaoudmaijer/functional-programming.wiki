@@ -50,4 +50,16 @@ WHERE {
 Ik was voor vandaag bang dat ik achter zou lopen door mijn afwezigheid, maar gelukkig heb ik mijn concept nu helemaal op orde en heb ik de juiste query. Aan het eind van de dag ben ik nog begonnen met het opschonen van de data van de enquete. Ik besloot de kolom: wat wil je worden? op te schonen aangezien iedereen daar net wat anders invult terwijl veel hetzelfde betekent.
 
 ## Dag 4 - Donderdag - Werken aan het maken van de datavisualisatie
+
+Op de vierde dag van het project ben ik weer bezig geweest met het manipuleren van data. Ik heb de kolom handmatig in de console omgezet tot een array. 
+
+- Uitleg gekregen over promise/ async await
+- Uitleg over data inladen uit een csv bestand.
+Zie [Data manipulatie]() voor de samenvatting en het onderzoek.
+
 ## Dag 5 - Vrijdag - Werken aan het maken van de datavisualisatie
+
+- Voortgang gesprekken 
+- Feedback
+
+### Weekend!
