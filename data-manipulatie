@@ -16,6 +16,12 @@ Eerst heb ik in de console alle waardes uit de kolom van de dataset van de enque
 var kolomString = `//Hiertussen plak je alle waardes van een dataset die je wilt gebruiken.
 `
 ```
+Vervolgens zet je deze waardes om naar json in een array.
+```
+var LijstAntwoorden = kolomString.split("\n");
+
+var LijstAntwoordenSchoon = new Array(); 
+```
 
 
 ## Data inladen vanuit csv

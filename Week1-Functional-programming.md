@@ -59,7 +59,53 @@ Zie [Data manipulatie]() voor de samenvatting en het onderzoek.
 
 ## Dag 5 - Vrijdag - Werken aan het maken van de datavisualisatie
 
-- Voortgang gesprekken 
-- Feedback
+Vandaag hadden we voortgang gesprekken. Dit was om erachter te komen hoever je stond en zodat je een overzicht kreeg van wat je allemaal nog moest doen. Na het gesprek kwam ik erachter dat ik nog best wel veel moest doen en een beetje achter liep. Ik was natuurlijk de hele week ziek geweest en dat merk je dan toch wel. 
+
+De feedback die ik heb gekregen:
+- Data opschonen kan functioneler, ik had replace gebruikt en elk woordje zelf vervangen, terwijl dit veel sneller/netter kan in 1 functie.
+
+```
+for(var i=0; i < LijstAntwoorden.length; i++){
+	opgeschoondAntwoord = LijstAntwoorden[i];
+
+	//-----General cleanup
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('devoloper', 'developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('weet ik nog niet', 'geen idee');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Zero', 'geen idee');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Moet ik nog uitvinden', 'geen idee');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('gelukkig', 'Gelukkig');
+
+	//-----Full stack developer
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Front/backender', 'full stack developer');
+
+	//-----Front-End Developer
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Frontend developer', 'Front-end developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('frontend developer', 'Front-end developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Frontend Developer', 'Front-end developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Webdeveloper', 'Front-end developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('front end developer', 'Front-end developer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('webdeveloper', 'Front-end developer');
+
+	//-----UX designer
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('ux designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Designer met specialisatie in visual', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Visual designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Visual Designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('visual designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('UX UI Designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Webdesigner', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Visual Interface Designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Ux engineer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('UI Designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Frontend designer', 'UX designer');
+	opgeschoondAntwoord = opgeschoondAntwoord.replace('Vormgever', 'UX designer');
+
+	//----Correctie toevoegen aan schone array
+	LijstAntwoordenSchoon[i] = opgeschoondAntwoord;
+}
+```
+Dit werkt wel, alleen kan functioneler dus ik ga dat nog even proberen beter aan te passen. 
+
+- Concept nog even een tweede keer bekijken en bespreken met Rik, aangezien het misschien interessanter kan zijn om de ruilmiddelen te laten zien op categorie dan om continent.
 
 ### Weekend!
