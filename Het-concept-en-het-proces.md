@@ -20,11 +20,9 @@ Vervolgens heb ik een onderwerp gekozen welke mij het meest interessants lijkt o
 ### Welke data heb ik daar voor nodig om mijn idee uit te gaan werken?
 
 Nadat ik mijn concept voor de datavisualisatie had bepaald, begon ik met nadenken over welke data ik nodig heb voor het concept en hoe ik dit kon gaan ophalen uit sparql. Ik had in ieder geval nodig:
-* 
-* 
-* 
-* 
-* 
+* Alle ruilmiddelen
+* Alle categorieën binnen de ruilmiddelen.
+
 Vervolgens moest ik gaan kijken hoe ik de data kon gaan ophalen.
 
 #### Hoe ga ik deze data ophalen?

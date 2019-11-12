@@ -25,7 +25,7 @@ var LijstAntwoordenSchoon = new Array();
 
 
 ## Data inladen vanuit csv
-
+Je kunt ook data inladen vanuit een csv bestand. Je kunt hier bijvoorbeeld Vizhub bij gebruiken.
 ## Promise
 
 ## async/await

@@ -12,3 +12,18 @@ Voor npm:
 ```js
 npm install d3
 ```
+## Canvas en SVG
+### Verschillen
+Svg: 
+- Html elementen, kun je genereren met javascript api's
+- Svg is xml based, elementen die kunnen genest zijn in andere elementen
+- Volgorde bij svg maakt uit
+- Svg voor schalen
+
+canvas: 
+- Raster
+- Canvas kun je maken met javascript
+- Canvas voor simpelere dingen
+
+Tijdens dit project werken we met SVG. Hiervan ga ik een paat voorbeelden laten zien:
+
