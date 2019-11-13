@@ -1,8 +1,6 @@
 Op deze pagina vind je onderzoek en uitleg over:
 
 * Data inladen
-* Promise
-* Async/await
 * Data manipuleren
 
 Voordat je de data kan manipuleren moet je deze inladen in javacsript. Dit kan je handmatig doen, maar ook met een functie. 
@@ -22,13 +20,18 @@ var LijstAntwoorden = kolomString.split("\n");
 
 var LijstAntwoordenSchoon = new Array(); 
 ```
-
+Nu staat de data in een array, dus kun je verder met het manipuleren/opschonen van de data.
 
 ## Data inladen vanuit csv
 Je kunt ook data inladen vanuit een csv bestand. Je kunt hier bijvoorbeeld Vizhub bij gebruiken.
-## Promise
-
-## async/await
-
+Op Vizhub kun je gemakkelijk een csv bestand inladen. Je hoeft deze alleen maar toe te voegen.
+![csv](images/csvfile.png)
+```
+d3.csv('https://vizhub.com/emmaoudmaijer/datasets/dataopschonenberoep.csv')
+  .then(data => {
+    console.log(data);
+  });
+```
+Na deze stap kun je in Vizhub al gelijk beginnen met het opschonen van je data.
 
 ## data manipuleren

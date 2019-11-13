@@ -39,4 +39,35 @@ Voordelen:
 - Vanwege de taal en de structuurflexibiliteit, kan je de taal dichter bij het probleem brengen. 
 - Werken met functionele talen zorgt voor nauwkeurig en snel schrijven van codes, vergemakkelijkt testen en debuggen. Je werkt met programma's op hoog niveau.
 
+## async/await
+Een async-functie kan een 'await' bevatten die de uitvoering van de async-functie pauzeert en wacht op de doorgegeven Promise en vervolgens de uitvoering van de async-functie hervat en terug geeft als de opgeloste waarde.
+
+Await is alleen geldig in async-functies. Als je het buiten de scope van een async-functie gebruikt, krijg je een error.
+
+```
+async function f() {
+  return 1;
+}
+```
+Het woord 'async' voor een functie betekent één eenvoudig ding: een functie retourneert altijd een belofte. Andere waarden worden automatisch verpakt in een opgeloste belofte.
+
+## Promise
+Het Promise (belofte) object wordt gebruikt voor uitgestelde en asynchrone berekeningen. Een Promise is in één van deze toestanden:
+
+- Pending: initiële toestand, niet vervuld (fulfilled) of verworpen (rejected).
+- Fulfilled: Successvolle uitvoering
+- Rejected: Afgewezen.
+- Settled: De Promise is vervuld (fulfilled) of afgewezen (rejected), maar niet 
+afwachtend (pending).
+
+```
+var p = new Promise( function(resolve,reject){
+    // ..
+} );
+```
+
+Promises kunnen aan elkaar worden vastgemaakt (chained), waarmee een reeks van asychronoon te voltooien stappen gepland kan worden. Een Promise is een belofte, het is een toekomstige waarde. 
+
+
 ## Hoe zie ik functional programming?
+
