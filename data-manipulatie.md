@@ -1,7 +1,7 @@
 Op deze pagina vind je onderzoek en uitleg over:
 
-* Data inladen
-* Data manipuleren
+* **Data inladen**
+* **Data manipuleren**
 
 Voordat je de data kan manipuleren moet je deze inladen in javacsript. Dit kan je handmatig doen, maar ook met een functie. 
 
@@ -11,7 +11,8 @@ Dit is de makkelijkste manier om snel data in te laden en om te zetten naar een 
 
 Eerst heb ik in de console alle waardes uit de kolom van de dataset van de enquete in een string gezet en deze in een variabelen gezet:
 ```
-var kolomString = `//Hiertussen plak je alle waardes van een dataset die je wilt gebruiken.
+var kolomString = `
+//Hiertussen plak je alle waardes van een dataset die je wilt gebruiken.
 `
 ```
 Vervolgens zet je deze waardes om naar json in een array.

@@ -1,4 +1,4 @@
-## Welkom op mijn Frontend-applications wiki!
+## Welkom op mijn Functional-programming wiki!
 
 ![Collectie film en foto's nmwc](images/collectiehomepage.png)
 
@@ -25,5 +25,6 @@ Om meer te weten over mijn concept en het proces zie: [Concept](https://github.c
 - https://css-tricks.com/guide-svg-animations-smil/
 - https://subscription.packtpub.com/book/application_development/9781789800104/5/ch05lvl1sec36/shared-state
 - https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0
+- https://svgjs.com/docs/2.7/
 
 

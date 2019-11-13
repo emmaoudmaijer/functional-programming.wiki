@@ -36,34 +36,19 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX edm: <http://www.europeana.eu/schemas/edm/>
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 
-# Deze query haalt de volgende onderliggende herkomst-dingen op onder term "geografische herkomst"
-# en telt hoeveel objecten daaraan gekoppeld zijn.
-# Dat levert dus heet aantal objecten per continent op.
-
-# Je kunt hiermee een interface bouwen, die "termmaster2" steeds vervangt door de herkomstSuper van je vorige query en daardoor inzoomt.
-# Deze truc kun je ook uithalen met categorie en subcategorie onder edm:object!
-
-# Deze query filtert bovendien op object soort "ruilmiddelen"
-
-SELECT ?herkomstSuper ?herkomstSuperLabel (COUNT(?cho) AS ?choCount) 
+SELECT ?cat ?catLabel (COUNT(?cho) AS ?choCount) 
 WHERE {
-  # geef ruilmiddelen
-  <https://hdl.handle.net/20.500.11840/termmaster12591> skos:narrower* ?type .
-  ?type skos:prefLabel ?typeLabel .
+  # geef subtypes van ruilmiddelen
+  <https://hdl.handle.net/20.500.11840/termmaster12591> skos:narrower/skos:narrower ?cat .
+  ?cat skos:prefLabel ?catLabel .
 
-  # geef de continenten
-  <https://hdl.handle.net/20.500.11840/termmaster2> skos:narrower ?herkomstSuper .
-  ?herkomstSuper skos:prefLabel ?herkomstSuperLabel .
+  # geef de subcategorieen van ruilmiddelen
+  ?cat skos:narrower* ?type .
 
-  # geef per continent de onderliggende geografische termen
-  ?herkomstSuper skos:narrower* ?herkomstSub .
-  ?herkomstSub skos:prefLabel ?herkomstSubLabel .
-
-  # geef objecten bij de onderliggende geografische termen
-  ?cho dct:spatial ?herkomstSub .
+  # geef objecten bij de onderliggende types
   ?cho edm:object ?type . 
   
-} GROUP BY ?herkomstSuper ?herkomstSuperLabel
+} GROUP BY ?cat ?catLabel
 ```
 ### Uitwerking
 
