@@ -1,9 +1,11 @@
 Op deze pagina vind je onderzoek en uitleg over:
 
 * **Data inladen**
-* **Data manipuleren**
+* **Data cleaning**
 
-Voordat je de data kan manipuleren moet je deze inladen in javacsript. Dit kan je handmatig doen, maar ook met een functie. 
+Om de data te kunnen opschonen heb ik gekozen voor een slordig antwoordveld uit de enquete. Hier werd gevraagd wat iemand later wilt worden. Dit was een open vraag wat betekend dat je deze natuurlijk op heel veel manieren kunt beantwoorden. Beroepen werden net anders beschreven, je had weet ik niet en geen idee, front-end developer en frondend, designer en ontwerper, noem maar op. Dit wilde ik gelijk trekken en zorgen dat de woorden met de zelfde betekenis hetzelfde werden.
+
+Voordat je de data kan cleanen moet je deze inladen in javacsript. Dit kan je handmatig doen, maar ook met een functie. 
 
 ## Data handmatig inladen
 
@@ -35,7 +37,7 @@ d3.csv('https://vizhub.com/emmaoudmaijer/datasets/dataopschonenberoep.csv')
 ```
 Na deze stap kun je in Vizhub al gelijk beginnen met het opschonen van je data.
 
-## data manipuleren
+## data cleaning
 
 Als je de data hebt ingeladen en hebt omgezet naar een array kun je gaan beginnen met het opschonen. 
 

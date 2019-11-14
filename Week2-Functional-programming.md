@@ -11,7 +11,7 @@ Vandaag heb ik de feedback van de check-up van vrijdag proberen te verwerken in 
 - Data opschonen kan functioneler, ik had replace gebruikt en elk woordje zelf vervangen, terwijl dit veel sneller/netter kan in 1 functie.
 - Concept aanpassen.
 
-Ik begon met kijken hoe ik de data functioneler kon gaan opschonen. Ik heb alles eigenlijk weggehaald en ben op nieuw begonnen met de array die ik wel al had gemaakt van de data. Ik ben op internet gaan kijken naar voorbeelden om data te cleanen en toen kwam ik uit bij map.
+Ik begon met kijken hoe ik de data functioneler kon gaan opschonen. Ik heb alles eigenlijk weggehaald en ben op nieuw begonnen met de array die ik wel al had gemaakt van de data. Ik ben op internet gaan kijken naar voorbeelden om data te cleanen en toen kwam ik uit bij map, en deze heb ik toegepast in de enquete.
 
 
 In de middag ben ik na gaan denken over mijn concept en ben ik deze gaan aanpassen. 
@@ -48,7 +48,7 @@ WHERE {
 Nu ik de sparql query had, kon ik aan de slag met het vervangen van de fake data voor de echte data. Dit bleek moeilijker dan gedacht en het lukte totaal niet. Helaas was dit bij meerdere mensen het geval. 
 
 ## Dag 4 - Donderdag - d3, data cleaning fake data vervangen door echte.
-OP de laatste dag voor de deadline ben ik bezig geweest met het afmaken van mijn wiki en readme en nog steeds met het invoegen van de data in d3. 
+OP de laatste dag voor de deadline ben ik bezig geweest met het afmaken van mijn wiki en readme en nog steeds met het invoegen van de data in d3. Dit heeft even geduurd en veel tijd gekost, maar is uiteindelijk wel gelukt. Kris heeft me hier een beetje mee geholpen en het me goed duidelijk gemaakt. 
 
 
 
