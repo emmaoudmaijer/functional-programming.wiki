@@ -34,7 +34,7 @@ PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 SELECT ?cat ?catLabel (COUNT(?cho) AS ?choCount) 
 WHERE {
   # geef subtypes van ruilmiddelen
-  <https://hdl.handle.net/20.500.11840/termmaster12591> skos:narrower/skos:narrower ?cat .
+  <https://hdl.handle.net/20.500.11840/termmaster12596> skos:narrower ?cat .
   ?cat skos:prefLabel ?catLabel .
 
   # geef de subcategorieen van ruilmiddelen

@@ -52,10 +52,10 @@ WHERE {
 ```
 ### Uitwerking
 
- ![](images/collectiehomepage.png)
+ ![datavisualisatie](images/datavisualisatie.png)
 De datavisualisatie
 
- ![](images/collectiehome.png)
+ ![datavisualisatie](images/datavisualisatiehover.png)
 
  Om meer te weten over wat ik per dag heb gedaan zie: 
  * [Week 1](https://github.com/emmaoudmaijer/functional-programming/wiki/Week1-Functional-programming)

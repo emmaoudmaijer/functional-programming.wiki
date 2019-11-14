@@ -64,7 +64,7 @@ Vandaag hadden we voortgang gesprekken. Dit was om erachter te komen hoever je s
 De feedback die ik heb gekregen:
 - Data opschonen kan functioneler, ik had replace gebruikt en elk woordje zelf vervangen, terwijl dit veel sneller/netter kan in 1 functie.
 
-```
+```js
 for(var i=0; i < LijstAntwoorden.length; i++){
 	opgeschoondAntwoord = LijstAntwoorden[i];
 

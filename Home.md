@@ -1,6 +1,6 @@
 ## Welkom op mijn Functional-programming wiki!
 
-![Collectie film en foto's nmwc](images/collectiehomepage.png)
+![visualisatie](images/datavisualisatie.png)
 
 ### Inleiding:
 
