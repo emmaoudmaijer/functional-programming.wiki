@@ -46,6 +46,7 @@ LijstAntwoorden.map(antwoord => {
   LijstAntwoordenSchoon.push(filterType(antwoord));
 });
 // Loop over de hele inhoud van de array heen.
+//Bron: https://www.freecodecamp.org/news/javascript-map-reduce-and-filter-explained-with-examples/
 
 function filterType(antwoord) {
   return antwoord
