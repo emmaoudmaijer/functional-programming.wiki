@@ -21,10 +21,12 @@ Om meer te weten over mijn concept en het proces zie: [Concept](https://github.c
 >Our students already know Bash, Git, GitHub, HTML, CSS, JavaScript, databases, Node, and npm. Not only that, they’re digital designers focussed on fixing problems for actual humans. In this track we focus on frontend frameworks, such as React and Vue, and data visualistion, mostly with D3. This enables students to make their ideas for the web into reality. Though the subject matter is technical, attention to user experience and interaction design is, as always in our programme, stressed.
 
 ## Bronnen
-- https://jsfiddle.net/matehu/w7h81xz2/
 - https://css-tricks.com/guide-svg-animations-smil/
 - https://subscription.packtpub.com/book/application_development/9781789800104/5/ch05lvl1sec36/shared-state
 - https://medium.com/javascript-scene/master-the-javascript-interview-what-is-functional-programming-7f218c68b3a0
 - https://svgjs.com/docs/2.7/
+- https://www.dyn-web.com/javascript/arrays/sort.php)
+- https://jsfiddle.net/matehu/w7h81xz2/
+
 
 
