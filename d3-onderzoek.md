@@ -75,14 +75,16 @@ line#limit {
 	stroke-dasharray: 3 6;
   }
 ```
-
+Bron: 
+- http://www.cagrimmett.com/til/2016/04/26/responsive-d3-bar-chart.html
+- https://bl.ocks.org/EmbraceLife/677054c8f535c77ddd95485523d97fcd
 ## Bar chart opzet
 
 ## Data invoegen in d3:
 
 **fake data**:
 ```js
-const sample = [
+const data = [
 	{
 	  categorie: 'Ijzergeld',
 	  value: 234,
