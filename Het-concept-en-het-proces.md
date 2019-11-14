@@ -52,6 +52,9 @@ WHERE {
   
 } GROUP BY ?cat ?catLabel
 ```
+
+Ik haal hier de subcategorie op bij de ruilmiddelen die vallen onder geld. Zo heb ik 7 categorieën overgehouden met daarbinnen de ruilmiddelen.
+
 ### Uitwerking
 
  ![datavisualisatie](images/datavisualisatie.png)

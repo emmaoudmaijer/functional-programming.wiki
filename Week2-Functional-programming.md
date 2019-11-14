@@ -45,9 +45,13 @@ WHERE {
   
 } GROUP BY ?cat ?catLabel
 ```
-Nu ik de sparql query had, kon ik aan de slag met het vervangen van de fake data voor de echte data. Dit bleek moeilijker dan gedacht en het lukte totaal niet. Helaas was dit bij meerdere mensen het geval.
+Nu ik de sparql query had, kon ik aan de slag met het vervangen van de fake data voor de echte data. Dit bleek moeilijker dan gedacht en het lukte totaal niet. Helaas was dit bij meerdere mensen het geval. 
 
 ## Dag 4 - Donderdag - d3, data cleaning fake data vervangen door echte.
 OP de laatste dag voor de deadline ben ik bezig geweest met het afmaken van mijn wiki en readme en nog steeds met het invoegen van de data in d3. 
+
+
+
+
 ## Dag 5 - Vrijdag - Eindoplevering
 ----DONE----

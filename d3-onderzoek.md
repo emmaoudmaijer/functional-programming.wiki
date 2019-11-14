@@ -43,8 +43,6 @@ Je kunt je svg ook maken met alleen html:
 Zo komt die er dan uit te zien:
 ![svg](images/svg.png)
 
-### SVG laten bewegen
-
 ## Canvas en SVG
 ### Verschillen
 **Svg:**
@@ -59,3 +57,69 @@ Zo komt die er dan uit te zien:
 - Canvas voor simpelere dingen
 
 
+## Eigen voorbeelden:
+### Lijn boven bar chart maken
+```js
+line = chart.append('line')
+		.attr('id', 'limit')
+		.attr('x1', 0)
+		.attr('y1', y)
+		.attr('x2', width)
+		.attr('y2', y)
+```
+**Css:**
+```
+line#limit {
+	stroke: White;
+	stroke-width: 3;
+	stroke-dasharray: 3 6;
+  }
+```
+
+## Bar chart opzet
+
+## Data invoegen in d3:
+
+**fake data**:
+```js
+const sample = [
+	{
+	  categorie: 'Ijzergeld',
+	  value: 234,
+	  color: '#000000'
+	},
+	{
+	  categorie: 'Kralengeld',
+	  value: 50,
+	  color: '#00a2ee'
+	},
+	{
+	  categorie: 'Stofgeld',
+	  value: 131,
+	  color: '#fbcb39'
+	},
+	{
+	  categorie: 'Verengeld',
+	  value: 3,
+	  color: '#007bc8'
+	},
+	{
+	  categorie: 'Stenen geld',
+	  value: 1,
+	  color: '#65cedb'
+	},
+	{
+	  categorie: 'Geldsnoeren',
+	  value: 126,
+	  color: '#65cedb'
+	  },
+	  {
+	  categorie: 'Schelpengeld',
+	  value: 165,
+	  color: '#65cedb'
+	  }
+  ];
+  ```
+  Dit is mijn fake data voor de datavisualisatie. Nu nog deze data vervangen met echte data uit sparql.
+
+**sparql data toevoegen in d3**:

@@ -69,3 +69,4 @@ Promises kunnen aan elkaar worden vastgemaakt (chained), waarmee een reeks van a
 
 ## Hoe zie ik functional programming?
 
+Ik begrijp zeker het principe van functional programming, maar vind het soms wel lastig. Ik ben vaak al heel blij als iets werkt ookal is het niet altijd de meest nette manier om iets te doen. Ik vind wel dat je functional programming eerst echt goed moet snappen om er mee aan de slag te gaan, aangezien het voor mij bijvoorbeeld niet echt sneller werkt om alles in 1 functie te stoppen terwijl ik niet snap hoe dat moet. Ik ben wel erg gemotiveerd om het te gaan leren begrijpen want ik denk dat als ik het helemaal onder de knie heb het me dan wel veel tijd kan gaan schelen en mijn code voor de buitenwereld misschien ook beter te begrijpen is.
