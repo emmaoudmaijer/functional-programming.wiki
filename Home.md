@@ -29,6 +29,8 @@ Om meer te weten over mijn concept en het proces zie: [Concept](https://github.c
 - https://jsfiddle.net/matehu/w7h81xz2/
 - https://www.modernways.be/myap/it/page/programming/js/JS%20-%20Promises.html
 - http://www.cagrimmett.com/til/2016/04/26/responsive-d3-bar-chart.html
+- https://www.tutorialsteacher.com/d3js/loading-data-from-file-in-d3js#d3.json
+- https://github.com/cmda-tt/course-19-20/tree/master/examples/d3
 
 
 
