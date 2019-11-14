@@ -66,6 +66,7 @@ var p = new Promise( function(resolve,reject){
 
 Promises kunnen aan elkaar worden vastgemaakt (chained), waarmee een reeks van asychronoon te voltooien stappen gepland kan worden. Een Promise is een belofte, het is een toekomstige waarde. 
 
+Bron: https://www.modernways.be/myap/it/page/programming/js/JS%20-%20Promises.html
 
 ## Hoe zie ik functional programming?
 

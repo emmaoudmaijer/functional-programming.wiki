@@ -41,10 +41,11 @@ Als je de data hebt ingeladen en hebt omgezet naar een array kun je gaan beginne
 
 ```js
 LijstAntwoorden.map(antwoord => {
-  LijstAntwoordenSchoon.push(filterTypos(antwoord));
+  LijstAntwoordenSchoon.push(filterType(antwoord));
 });
+// Loop over de hele inhoud van de array heen.
 
-function filterTypos(antwoord) {
+function filterType(antwoord) {
   return antwoord
     .replace('devoloper', 'developer')
     .replace('weet ik nog niet', 'geen idee')
@@ -78,6 +79,7 @@ function filterTypos(antwoord) {
     .replace('Vormgever', 'UX designer');
 
 };
+// Vervang alle losse waardes die verkeerd staan of niet kloppen met de juiste nieuwe waarde.
 
 	// //---Sort array (source: https://www.dyn-web.com/javascript/arrays/sort.php)
 	LijstAntwoordenSchoon.sort(function(a,b){
@@ -89,9 +91,13 @@ function filterTypos(antwoord) {
 	        return 0;
 	    }
 	});
-
+// hier zet je de waardes in alfabetische volgorde 
 
 	// //---Output
 	console.log(LijstAntwoorden);
 	console.log(LijstAntwoordenSchoon);
+  // hier log je de oude array, en nieuwe opgeschoonde array terug naar de console
 ```
+
+In je console krijg je dan nu deze opgeschoonde array terug:
+![array](images.opschonen.png)

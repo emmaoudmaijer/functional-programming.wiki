@@ -27,6 +27,7 @@ Om meer te weten over mijn concept en het proces zie: [Concept](https://github.c
 - https://svgjs.com/docs/2.7/
 - https://www.dyn-web.com/javascript/arrays/sort.php)
 - https://jsfiddle.net/matehu/w7h81xz2/
+- https://www.modernways.be/myap/it/page/programming/js/JS%20-%20Promises.html
 
 
 

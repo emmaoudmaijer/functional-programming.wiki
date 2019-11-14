@@ -123,3 +123,21 @@ const sample = [
   Dit is mijn fake data voor de datavisualisatie. Nu nog deze data vervangen met echte data uit sparql.
 
 **sparql data toevoegen in d3**:
+
+```js
+function Ruilmiddelperland() {
+	fetch(url +"?query="+ encodeURIComponent(query) + "&format=json")
+		.then(data => data.json())
+		.then(json => {
+			const newResults = json.results.bindings
+				.map(result => {
+					return {
+						category: result.catLabel.value,
+						value: Number(result.choCount.value)
+					}
+				})
+
+			bouwViz(newResults)
+		})
+}
+```
