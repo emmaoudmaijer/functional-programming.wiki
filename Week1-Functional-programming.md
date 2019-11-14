@@ -21,7 +21,8 @@ Op de tweede dag van het project begon ik met het maken van schetsen voor mijn c
 
 ## Dag 3 - Woensdag - Beginnen aan het maken van de datavisualisatie
 Op de derde dag ben ik weer naar school gegaan omdat ik niet te veel wilde missen. Ik heb mijn concept voorgelegd bij Ivo en gekeken met hem naar de beste manier om de data op te halen uit sparql. We hebben de naar de sparql query gekeken en deze afgekregen. Deze query haalt de volgende onderliggende herkomst-dingen op onder term "geografische herkomst" en telt hoeveel objecten daaraan gekoppeld zijn. Hiermee heb je dus heet aantal objecten per continent opgehaald. Alles met behulp van deze query:
-```
+```js
+`
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
@@ -44,6 +45,7 @@ WHERE {
   ?cho edm:object ?type . 
   
 } GROUP BY ?herkomstSuper ?herkomstSuperLabel
+`
 ```
  Je kunt met deze query een interface bouwen, die "termmaster2" steeds vervangt door de herkomstSuper van je vorige query en daardoor inzoomt. Deze query filtert op object soort "ruilmiddelen"
 

@@ -23,7 +23,8 @@ Mijn concept was eerst dat je ruilmiddelen kon zien per continent, en wilde dus 
 Vandaag heb ik een nieuwe sparql query gekregen van Ivo voor de aanpassing van mijn concept. Hiermee haal ik alle subcategorieën op die vallen onder ruilmiddelen. Ik heb voor de subcategorieën gekozen omdat je dan meer informatie krijgt over wat voor ruilmiddelen er zijn en je niet alleen maar het kopje 'geld' ziet, maar ook ziet wat voor geld er dan in de collectie zit. 
 
 ### Nieuwe sparql query
-```
+```js
+`
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
@@ -44,6 +45,7 @@ WHERE {
   ?cho edm:object ?type . 
   
 } GROUP BY ?cat ?catLabel
+`
 ```
 Nu ik de sparql query had, kon ik aan de slag met het vervangen van de fake data voor de echte data. Dit bleek moeilijker dan gedacht en het lukte totaal niet. Helaas was dit bij meerdere mensen het geval. 
 
