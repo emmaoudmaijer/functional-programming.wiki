@@ -293,3 +293,7 @@ function Ruilmiddelperland() {
 		})
 }
 ```
+[Kris Kuiper](https://github.com/kriskuiper/functional-programming) heeft me geholpen met de data in te laden. Zelf heb ik hier aangepast:
+- Een functie gemaakt die de data ophaald uit de query.
+- Eigen categorie en waarde opgehaald uit mijn eigen query.
+- newResults in een nieuwe array gezet met map.
