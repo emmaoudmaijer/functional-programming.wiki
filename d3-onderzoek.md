@@ -80,6 +80,137 @@ Bron:
 - https://bl.ocks.org/EmbraceLife/677054c8f535c77ddd95485523d97fcd
 ## Bar chart opzet
 
+```js
+function bouwViz(results) {
+	const svg = d3.select('svg');
+
+	const margin = 80;
+	const width = 1000 - 2 * margin;
+	const height = 600 - 2 * margin;
+
+	const chart = svg.append('g')
+		.attr('transform', `translate(${margin}, ${margin})`);
+
+	const xScale = d3.scaleBand()
+		.range([0, width])
+		.domain(results.map((s) => s.category))
+		.padding(0.4)
+
+	const yScale = d3.scaleLinear()
+		.range([height, 0])
+		.domain([0, 240]);
+
+	const makeYLines = () => d3.axisLeft()
+		.scale(yScale)
+
+	chart.append('g')
+		.attr('transform', `translate(0, ${height})`)
+		.call(d3.axisBottom(xScale));
+
+	chart.append('g')
+		.call(d3.axisLeft(yScale));
+
+	chart.append('g')
+		.attr('class', 'grid')
+		.call(makeYLines()
+		.tickSize(-width, 0, 0)
+		.tickFormat('')
+		)
+
+	const categroryBar = chart.selectAll()
+		.data(results)
+		.enter()
+		.append('g')
+
+	categroryBar
+		.append('rect')
+		.attr('class', 'bar')
+		.attr('x', (g) => xScale(g.category))
+		.attr('y', (g) => yScale(g.value))
+		.attr('height', (g) => height - yScale(g.value))
+		.attr('width', xScale.bandwidth())
+		.on('mouseenter', function (actual, i) {
+		d3.selectAll('.value')
+			.attr('opacity', 0)
+
+		d3.select(this)
+			.transition()
+			.duration(300)
+			.attr('opacity', 0.6)
+			.attr('x', (a) => xScale(a.category) - 5)
+			.attr('width', xScale.bandwidth() + 10)
+
+		const y = yScale(actual.value)
+
+	// LIJN BOVEN DE BAR CHARTS VOOR EEN DUIDELIJK OVERZICHT
+		line = chart.append('line')
+			.attr('id', 'limit')
+			.attr('x1', 0)
+			.attr('y1', y)
+			.attr('x2', width)
+			.attr('y2', y)
+
+		categroryBar.append('text')
+			.attr('class', 'divergence')
+			.attr('x', (a) => xScale(a.category) + xScale.bandwidth() / 2)
+			.attr('y', (a) => yScale(a.value) + 30)
+			.attr('fill', 'white')
+			.attr('text-anchor', 'middle')
+
+		})
+		.on('mouseleave', function () {
+		d3.selectAll('.value')
+			.attr('opacity', 1)
+
+		d3.select(this)
+			.transition()
+			.duration(300)
+			.attr('opacity', 1)
+			.attr('x', (a) => xScale(a.category))
+			.attr('width', xScale.bandwidth())
+
+// Bovenste lijn voor de max weghalen als je de muis op een andere bar doet.
+		chart.selectAll('#limit').remove()
+		chart.selectAll('.divergence').remove()
+		})
+
+	categroryBar
+		.append('text')
+		.attr('class', 'value')
+		.attr('x', (a) => xScale(a.category) + xScale.bandwidth() / 2)
+		.attr('y', (a) => yScale(a.value) + 40)
+		.attr('text-anchor', 'middle')
+		.text((a) => `${a.value}`)
+
+// Text naast de visualisatie op de y as 'Aantal ruilmiddelen'
+	svg
+		.append('text')
+		.attr('class', 'label')
+		.attr('x', -(height / 2) - margin)
+		.attr('y', margin / 2.4)
+		.attr('transform', 'rotate(-90)')
+		.attr('text-anchor', 'middle')
+		.text('Aantal ruilmiddelen')
+
+// Text onder de visualisatie op de x as 'categorie'
+	svg.append('text')
+		.attr('class', 'label')
+		.attr('x', width / 2 + margin)
+		.attr('y', height + margin * 1.7)
+		.attr('text-anchor', 'middle')
+		.text('categorie')
+
+// Text voor titel visualisatie 'Uit welke ruilmiddelen bestaat de collectie?'
+	svg.append('text')
+		.attr('class', 'title')
+		.attr('x', width / 2 + margin)
+		.attr('y', 40)
+		.attr('text-anchor', 'middle')
+		.text('Uit welke ruilmiddelen bestaat de collectie van het NMWC?')
+
+}
+```
+
 ## Data invoegen in d3:
 
 **fake data**:

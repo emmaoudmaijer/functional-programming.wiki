@@ -103,4 +103,4 @@ function filterType(antwoord) {
 ```
 
 In je console krijg je dan nu deze opgeschoonde array terug:
-![array](images.opschonen.png)
+![array](images/opschonen.png)
