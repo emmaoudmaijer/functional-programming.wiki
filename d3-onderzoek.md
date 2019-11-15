@@ -182,7 +182,9 @@ Nieue constante voor elke bar, selecteer de hele chart, en roep de data aan die 
 		chart.selectAll('#limit').remove()
 		chart.selectAll('.divergence').remove()
 		})
-
+```
+Als laatst zet je text op de x en y as en kun je de visualisatie een naam geven. Ook geef ik hier mee dat er een waarde in text vorm op de bar moet staan. 
+```js
 	categroryBar
 		.append('text')
 		.attr('class', 'value')
@@ -190,9 +192,7 @@ Nieue constante voor elke bar, selecteer de hele chart, en roep de data aan die 
 		.attr('y', (a) => yScale(a.value) + 40)
 		.attr('text-anchor', 'middle')
 		.text((a) => `${a.value}`)
-```
-Als laatst zet je text op de x en y as en kun je de visualisatie een naam geven.
-```js
+
 // Text naast de visualisatie op de y as 'Aantal ruilmiddelen'
 	svg
 		.append('text')
