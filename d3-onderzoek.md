@@ -75,7 +75,15 @@ line#limit {
 	stroke-dasharray: 3 6;
   }
 ```
+BandScale spiltst het bereik in banden (waarbij n het aantal waarden in de domeinarray is) en berekent de posities en breedten van de banden rekening houdend met een gespecificeerde opvulling. De breedte van elke band is toegankelijk via .bandwidth ():
+
+```js
+var bandScale = d3.scaleBand()
+
+bandScale.bandwidth();  // returns 40
+```
 Bron: 
+- https://www.d3indepth.com/scales/
 - http://www.cagrimmett.com/til/2016/04/26/responsive-d3-bar-chart.html
 - https://bl.ocks.org/EmbraceLife/677054c8f535c77ddd95485523d97fcd
 ## Bar chart opzet
