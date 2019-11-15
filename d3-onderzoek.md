@@ -80,14 +80,19 @@ Bron:
 - https://bl.ocks.org/EmbraceLife/677054c8f535c77ddd95485523d97fcd
 ## Bar chart opzet
 
+Opzet voor svg, selecteer uit de html de svg en stopt deze in een variabele
+Vervolgens geef je de svg een hoogte en een breedte en een margin, als je dat wilt.
 ```js
-function bouwViz(results) {
 	const svg = d3.select('svg');
 
 	const margin = 80;
 	const width = 1000 - 2 * margin;
 	const height = 600 - 2 * margin;
 
+```
+Dan maak je een constante chart aan, die je toevoegd aan een groep, hier ga je de margin aanroepen.
+Vervolgens bepaal roep je de width voor op de x-as voor het bereik en geef je aan wat hier moet komen te staan, in dit geval moet hier de naam van de catogorie van elke bar komen te staan uit de database. Voor de y-as doe je bijne hetzelfde en roep je de height aan en geef je een bereik mee.
+```js
 	const chart = svg.append('g')
 		.attr('transform', `translate(${margin}, ${margin})`);
 
@@ -102,7 +107,9 @@ function bouwViz(results) {
 
 	const makeYLines = () => d3.axisLeft()
 		.scale(yScale)
-
+```
+Hier maak je weer een nieuwe groep aan, en geef ik grid mee aan de achtergrond van de grafiek, zodat je duidelijk kunt zien tot waar de bars precies komen. Ook geef ik de y-as en x-as een lijn mee aan de zijkant en onderkant.
+```js
 	chart.append('g')
 		.attr('transform', `translate(0, ${height})`)
 		.call(d3.axisBottom(xScale));
@@ -116,7 +123,9 @@ function bouwViz(results) {
 		.tickSize(-width, 0, 0)
 		.tickFormat('')
 		)
-
+```
+Nieue constante voor elke bar, selecteer de hele chart, en roep de data aan die je wilt gebruiken en maak een nieuwe groep. De bar wordt nu vierkant. Ook geef ik een hover mee aan elke bar. Als je hovert, wordt eerst de bar weggehaald en een nieuwe terug geplaatst met een doorzichtigheid. Anders bleef de oude bar staan, en zie je ze over elkaar heen. Als je de hover loslaat, komt de bar weer terug. Ook voeg ik een lijn toe aan de max van elke bar. 
+```js
 	const categroryBar = chart.selectAll()
 		.data(results)
 		.enter()
@@ -153,7 +162,7 @@ function bouwViz(results) {
 		categroryBar.append('text')
 			.attr('class', 'divergence')
 			.attr('x', (a) => xScale(a.category) + xScale.bandwidth() / 2)
-			.attr('y', (a) => yScale(a.value) + 30)
+			//.attr('y', (a) => yScale(a.value) + 30)
 			.attr('fill', 'white')
 			.attr('text-anchor', 'middle')
 
@@ -181,7 +190,9 @@ function bouwViz(results) {
 		.attr('y', (a) => yScale(a.value) + 40)
 		.attr('text-anchor', 'middle')
 		.text((a) => `${a.value}`)
-
+```
+Als laatst zet je text op de x en y as en kun je de visualisatie een naam geven.
+```js
 // Text naast de visualisatie op de y as 'Aantal ruilmiddelen'
 	svg
 		.append('text')
