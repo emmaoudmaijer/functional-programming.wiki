@@ -40,7 +40,7 @@ Na deze stap kun je in Vizhub al gelijk beginnen met het opschonen van je data.
 ## data cleaning
 
 Als je de data hebt ingeladen en hebt omgezet naar een array kun je gaan beginnen met het opschonen. 
-Hiervoor gebruik ik map, die de lijst met antwoorden omzet naar naar een array
+Hiervoor gebruik ik map, die de lijst met antwoorden omzet naar naar een nieuwe array
 ```js
 LijstAntwoorden.map(antwoord => {
   LijstAntwoordenSchoon.push(filterType(antwoord));
